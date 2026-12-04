@@ -152,6 +152,7 @@ LightingData.asset     binary
 # Exclude shader files from GitHub language stats
 *.shader linguist-vendored
 *.cginc linguist-vendored
-*.hlsl linguist-vendored
-Assets/TextMesh?Pro/** linguist-vendored
+*.compute linguist-vendored
+*.raytrace linguist-vendored
+Assets/TextMesh?Pro/** linguist-vendore
 
