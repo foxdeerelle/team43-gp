@@ -150,9 +150,13 @@ Packages/packages-lock.json linguist-generated
 LightingData.asset     binary
 
 # Exclude shader files from GitHub language stats
+*.hlsl linguist-vendored
 *.shader linguist-vendored
+*.shadergraph linguist-vendored
+*.shadersubgraph linguist-vendored
 *.cginc linguist-vendored
 *.compute linguist-vendored
 *.raytrace linguist-vendored
-Assets/TextMesh?Pro/** linguist-vendore
+Assets/TextMesh*Pro/** linguist-vendored
+
 
